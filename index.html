@@ -178,6 +178,18 @@ p+p{margin-top:18px}
 .facts{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
 .facts .card b{display:block;font:500 34px/1 var(--serif);color:var(--gold-2);margin-bottom:10px}
 
+/* об авторе */
+.author{background:linear-gradient(180deg,var(--bg3),var(--bg))}
+.author-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:70px;align-items:center}
+.author .ph{position:relative;max-width:420px;width:100%;margin-inline:auto}
+.author .ph::before{content:"";position:absolute;inset:18px -18px -18px 18px;border:1px solid rgba(217,178,106,.55);border-radius:26px}
+.author .ph img{position:relative;display:block;width:100%;height:auto;border-radius:26px}
+.author h2{margin-bottom:10px}
+.author .role{font-size:18px;color:var(--ice);margin-bottom:26px}
+.author .nums{display:flex;gap:14px 40px;flex-wrap:wrap;margin-bottom:28px;padding:22px 0;border-block:1px solid var(--line)}
+.author .nums b{display:block;font:600 40px/1.1 var(--serif);font-variant-numeric:lining-nums}
+.author .nums span{font-weight:600;font-size:16px}
+
 /* финал */
 .final{text-align:center;background:radial-gradient(50% 70% at 50% 50%,rgba(40,90,160,.3),transparent 70%),var(--bg)}
 .final p.l1{font-size:19px;color:var(--muted);max-width:620px;margin:0 auto 30px}
@@ -210,6 +222,7 @@ footer .contacts{align-items:center;font-size:16px;color:var(--text);margin-bott
 footer .contacts a{color:var(--gold-2)}
 footer .tg{display:inline-flex;align-items:center;gap:12px;text-decoration:none;font-weight:500}
 footer .tg svg{width:44px;height:44px;padding:11px 12px 11px 10px;border-radius:50%;background:linear-gradient(120deg,#f6e2ad,#d9b26a 55%,#b88d45);fill:#1a1206}
+footer .legal{margin-top:24px;font-size:13px}
 footer a{color:var(--muted)}footer a:hover{color:var(--gold-2)}
 
 /* липкая кнопка на телефоне */
@@ -219,13 +232,14 @@ footer a{color:var(--muted)}footer a:hover{color:var(--gold-2)}
 
 @media (max-width:900px){
   section{padding:80px 0}
-  .sut-grid,.found,.meet-grid,.prog-grid,.orbit-wrap,.vip-box{grid-template-columns:1fr;gap:44px}
+  .sut-grid,.found,.meet-grid,.prog-grid,.orbit-wrap,.author-grid,.vip-box{grid-template-columns:1fr;gap:44px}
   .sync,.loop{position:static}
   .res{grid-template-columns:1fr 1fr}
   .fmt,.pr,.facts{grid-template-columns:1fr}
   .vip-box{padding:34px 24px}
   .tl{grid-template-columns:repeat(5,1fr);row-gap:26px}
   .tl::before,.tl .fill{display:none}
+  .author .ph::before{inset:10px -10px -10px 10px}
   .found .tower{order:2}
   .sticky{display:block}
   #dna{opacity:.25}
@@ -501,6 +515,23 @@ footer a{color:var(--muted)}footer a:hover{color:var(--gold-2)}
   </div>
 </section>
 
+<!-- ОБ АВТОРЕ -->
+<section class="author" id="avtor">
+  <div class="wrap author-grid">
+    <div class="ph rv"><img src="darya.jpg" width="900" height="1124" alt="Дарья Ростовцева" loading="lazy" decoding="async"></div>
+    <div>
+      <span class="eyebrow rv">Об авторе</span>
+      <h2 class="rv">Дарья Ростовцева</h2>
+      <p class="role rv">Основатель «Архитектуры сознания»</p>
+      <div class="nums rv"><div><b class="gold">10+ лет</b><span>исследований</span></div><div><b class="gold">5 000+</b><span>участников</span></div></div>
+      <div class="rv">
+        <p>Дарья соединяет то, что обычно изучают по отдельности: нейробиологию, подсознание и тело. Её подход обходится без долгих проработок. В основе лежит понимание того, как устроены мозг, гормоны и нервная система, и простые приёмы, которые меняют состояние уже во время практики</p>
+        <p class="muted">Автор программ «Протокол остановки ума», «Код денег», «Внутренний Авторитет», «За пределами заболеваний» и «Биохимия денег»</p>
+      </div>
+    </div>
+  </div>
+</section>
+
 <!-- 8. ЗАКЛЮЧЕНИЕ -->
 <section class="final">
   <div class="wrap">
@@ -571,8 +602,11 @@ footer a{color:var(--muted)}footer a:hover{color:var(--gold-2)}
     <a class="tg" href="https://t.me/+hwuWRnVb0GQxNGJi" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.9 4.3 18.8 19c-.2 1-.9 1.3-1.7.8l-4.8-3.5-2.3 2.2c-.3.3-.5.5-1 .5l.4-4.9 8.9-8c.4-.4-.1-.5-.6-.2L6.700 12.800l-4.700-1.500c-1-.3-1-1 .2-1.500l18.400-7.100c.9-.3 1.600.2 1.300 1.600z"/></svg>Телеграм-канал</a>
   </div>
   <div class="wrap">
-    <span>Архитектура сознания · Дарья Ростовцева</span>
     <span><a href="https://thebodymindcode.ru/oferta/" target="_blank" rel="noopener">Оферта</a> · <a href="https://thebodymindcode.ru/politika/" target="_blank" rel="noopener">Политика конфиденциальности</a></span>
+  </div>
+  <div class="wrap legal">
+    <span>© 2026 Архитектура Сознания</span>
+    <span>ИП Ростовцева Дарья Валерьевна · <span style="white-space:nowrap">ИНН: 241103415641</span></span>
   </div>
 </footer>
 
