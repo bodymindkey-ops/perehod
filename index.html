@@ -61,9 +61,8 @@ p+p{margin-top:18px}
 .byline{font-size:13px;letter-spacing:.14em;text-transform:lowercase;color:var(--muted);margin-bottom:34px}
 .hero h1{font-size:clamp(64px,13vw,168px);letter-spacing:.06em;line-height:.95;margin-bottom:22px}
 .hero .when{font:500 clamp(18px,2.2vw,24px)/1.3 var(--sans);color:var(--ice);margin-bottom:22px;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
-.hero .when .dot{width:6px;height:6px;border-radius:50%;background:var(--gold)}
-.hero .lead{max-width:470px;font-size:19px;color:var(--muted);margin-bottom:38px}
-.hero .lead b{color:var(--text);font-weight:500}
+.hero .lead{max-width:500px;margin-top:0;font-size:18px;color:var(--muted);margin-bottom:38px}
+.hero .lead-key{max-width:500px;font:600 clamp(20px,2vw,24px)/1.35 var(--sans);color:var(--text);margin-bottom:14px}
 .ctas{display:flex;gap:14px;flex-wrap:wrap}
 .scroll-hint{position:absolute;left:50%;bottom:22px;transform:translateX(-50%);z-index:2;width:22px;height:36px;border:1px solid rgba(207,228,247,.35);border-radius:12px}
 .scroll-hint::after{content:"";position:absolute;left:50%;top:7px;width:3px;height:7px;margin-left:-1.5px;border-radius:2px;background:var(--gold);animation:sh 1.8s var(--ease) infinite}
@@ -88,15 +87,10 @@ p+p{margin-top:18px}
 /* фундамент */
 .found{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center;margin-top:90px}
 .tower{display:flex;flex-direction:column;gap:8px;max-width:420px;margin-inline:auto;width:100%}
-.fl{padding:14px 18px;border-radius:12px;text-align:center;font-size:15px;border:1px dashed rgba(207,228,247,.3);color:var(--ice);background:rgba(127,182,232,.05);transition:transform 1s var(--ease),opacity 1s var(--ease)}
-.js .tower:not(.on) .fl{opacity:.35;transform:translateY(-10px) rotate(-1.5deg)}
-.js .tower:not(.on) .fl:nth-child(2n){transform:translateY(-6px) rotate(1.2deg)}
-.tower .fl:nth-child(1){transition-delay:1.1s}.tower .fl:nth-child(2){transition-delay:.95s}.tower .fl:nth-child(3){transition-delay:.8s}.tower .fl:nth-child(4){transition-delay:.65s}
 .base{margin-top:8px;padding:20px;border-radius:14px;background:linear-gradient(120deg,rgba(246,226,173,.18),rgba(217,178,106,.08));border:1px solid rgba(217,178,106,.5);text-align:center;transition:transform 1s var(--ease),opacity 1s var(--ease)}
 .js .tower:not(.on) .base{opacity:0;transform:translateY(30px)}
 .base b{display:block;font:600 22px/1.2 var(--serif);color:var(--gold-2);letter-spacing:.04em;margin-bottom:8px}
 .base span{font-size:14px;color:var(--ice)}
-.tower-cap{display:flex;justify-content:space-between;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin-bottom:4px}
 
 .quote-big{text-align:center;padding:100px 0 20px}
 .quote-big p{font:500 italic clamp(32px,5vw,58px)/1.15 var(--serif);max-width:900px;margin-inline:auto}
@@ -212,6 +206,10 @@ details p{padding:0 0 24px;color:var(--muted)}
 
 footer{padding:50px 0 110px;background:var(--bg);font-size:14px;color:var(--muted);border-top:1px solid var(--line)}
 footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+footer .contacts{align-items:center;font-size:16px;color:var(--text);margin-bottom:30px;padding-bottom:30px;border-bottom:1px solid var(--line)}
+footer .contacts a{color:var(--gold-2)}
+footer .tg{display:inline-flex;align-items:center;gap:12px;text-decoration:none;font-weight:500}
+footer .tg svg{width:44px;height:44px;padding:11px 12px 11px 10px;border-radius:50%;background:linear-gradient(120deg,#f6e2ad,#d9b26a 55%,#b88d45);fill:#1a1206}
 footer a{color:var(--muted)}footer a:hover{color:var(--gold-2)}
 
 /* липкая кнопка на телефоне */
@@ -236,7 +234,7 @@ footer a{color:var(--muted)}footer a:hover{color:var(--gold-2)}
   body{font-size:16px}
   .res{grid-template-columns:1fr}
   .hero{padding-top:70px;align-items:flex-end}
-  .hero .lead{font-size:17px}
+  .hero .lead{font-size:16px;margin-bottom:28px}
   .ctas .btn{width:100%}
   .key{padding:22px 20px}
   .layer .nm{width:110px;font-size:14px}
@@ -260,11 +258,11 @@ footer a{color:var(--muted)}footer a:hover{color:var(--gold-2)}
   <div class="wrap">
     <div class="byline">архитектура сознания · дарья ростовцева</div>
     <h1 class="gold">ПЕРЕХОД</h1>
-    <div class="when">10 дней <span class="dot"></span> старт 17 декабря</div>
-    <p class="lead">Тело и психика, которые <b>наконец работают вместе</b>. И новый год, который начинается с опоры</p>
+    <div class="when">17 декабря</div>
+    <p class="lead-key">Ключ к целям, энергии и здоровью лежит там, где его почти никто не&nbsp;ищет</p>
+    <p class="lead">Задолго до того, как цель записана в список, тело уже решило, сбудется ли она. Всё, что задумано на новый год, сначала должно стать возможным для тела и психики. Переход начинается с&nbsp;фундамента</p>
     <div class="ctas">
       <a class="btn btn-gold" href="#uchastie">Выбрать формат <span class="arr">→</span></a>
-      <a class="btn btn-ghost" href="#10-dney">Как проходят 10 дней</a>
     </div>
   </div>
   <div class="scroll-hint" aria-hidden="true"></div>
@@ -318,12 +316,7 @@ footer a{color:var(--muted)}footer a:hover{color:var(--gold-2)}
           <p>И главное: <b style="color:var(--gold-2);font-weight:500">это просто.</b> Без бесконечных проработок, без раскопок прошлого, без насилия над собой. Когда эти ключи в руках, всё выстраивается удивительно легко.</p>
         </div>
       </div>
-      <div class="tower rv" id="tower" aria-label="Схема: этажи и фундамент">
-        <div class="tower-cap"><span>этажи</span><span>обычно строят сразу их</span></div>
-        <div class="fl">Аффирмации</div>
-        <div class="fl">Визуализации</div>
-        <div class="fl">Планы</div>
-        <div class="fl">Желания</div>
+      <div class="tower rv" id="tower" aria-label="Фундамент: тело, нервная система, гормоны, подсознание">
         <div class="base"><b>ФУНДАМЕНТ</b><span>тело · нервная система · гормоны · подсознание</span></div>
       </div>
     </div>
@@ -527,21 +520,21 @@ footer a{color:var(--muted)}footer a:hover{color:var(--gold-2)}
         <h3>Зум-встреча «Тело. Когнитивный диссонанс»</h3>
         <div class="sum gold">2 000 ₽</div>
         <p class="muted">Встреча 20 декабря в 15:00 мск и её запись</p>
-        <a class="btn btn-ghost pay" data-plan="meet" href="https://t.me/TheBodyMindCode_support" target="_blank" rel="noopener">Участвовать</a>
+        <a class="btn btn-ghost pay" data-plan="meet" href="https://payform.ru/6ddeBwD/" target="_blank" rel="noopener">Участвовать</a>
       </div>
       <div class="card hit rv">
         <span class="tag">основной формат</span>
         <h3>Программа «Переход»</h3>
         <div class="sum gold">8 500 ₽</div>
         <p class="muted">Программа на 10 дней, зум-встреча и её запись, Телеграм-канал с поддержкой, доступ навсегда</p>
-        <a class="btn btn-gold pay" data-plan="program" href="https://t.me/TheBodyMindCode_support" target="_blank" rel="noopener">Участвовать <span class="arr">→</span></a>
+        <a class="btn btn-gold pay" data-plan="program" href="https://payform.ru/ngdeBpB/" target="_blank" rel="noopener">Участвовать <span class="arr">→</span></a>
       </div>
       <div class="card vip rv" style="border-color:rgba(217,178,106,.6)">
         <span class="tag">5 мест</span>
         <h3>VIP-переход</h3>
         <div class="sum gold">18 500 ₽</div>
         <p class="muted">Всё, что входит в программу, и личная сессия с Дарьей: цели и план на 2027 год лично для вас</p>
-        <a class="btn btn-gold pay" data-plan="vip" href="https://t.me/TheBodyMindCode_support" target="_blank" rel="noopener">Забронировать <span class="arr">→</span></a>
+        <a class="btn btn-gold pay" data-plan="vip" href="https://payform.ru/5udeBto/" target="_blank" rel="noopener">Забронировать <span class="arr">→</span></a>
       </div>
     </div>
 
@@ -573,9 +566,13 @@ footer a{color:var(--muted)}footer a:hover{color:var(--gold-2)}
 </main>
 
 <footer>
+  <div class="wrap contacts">
+    <span>ПОДДЕРЖКА: <a href="https://t.me/TheBodyMindCode_support" target="_blank" rel="noopener">@TheBodyMindCode_support</a></span>
+    <a class="tg" href="https://t.me/+hwuWRnVb0GQxNGJi" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.9 4.3 18.8 19c-.2 1-.9 1.3-1.7.8l-4.8-3.5-2.3 2.2c-.3.3-.5.5-1 .5l.4-4.9 8.9-8c.4-.4-.1-.5-.6-.2L6.700 12.800l-4.700-1.500c-1-.3-1-1 .2-1.500l18.400-7.100c.9-.3 1.600.2 1.300 1.600z"/></svg>Телеграм-канал</a>
+  </div>
   <div class="wrap">
     <span>Архитектура сознания · Дарья Ростовцева</span>
-    <span><a href="https://thebodymindcode.ru/oferta/" target="_blank" rel="noopener">Оферта</a> · <a href="https://thebodymindcode.ru/politika/" target="_blank" rel="noopener">Политика конфиденциальности</a> · <a href="https://t.me/TheBodyMindCode_support" target="_blank" rel="noopener">Поддержка</a></span>
+    <span><a href="https://thebodymindcode.ru/oferta/" target="_blank" rel="noopener">Оферта</a> · <a href="https://thebodymindcode.ru/politika/" target="_blank" rel="noopener">Политика конфиденциальности</a></span>
   </div>
 </footer>
 
