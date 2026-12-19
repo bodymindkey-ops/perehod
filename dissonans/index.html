@@ -1,0 +1,562 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<script>document.documentElement.className="js"</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Тело. Когнитивный диссонанс · зум-встреча Дарьи Ростовцевой</title>
+<meta name="description" content="Зум-встреча Дарьи Ростовцевой · 20 декабря, 15:00 мск. О механизме, который незаметно решает, какой жизнью жить человеку">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://bodymindkey-ops.github.io/perehod/dissonans/">
+<meta property="og:title" content="Тело. Когнитивный диссонанс">
+<meta property="og:description" content="Зум-встреча Дарьи Ростовцевой · 20 декабря, 15:00 мск">
+<meta property="og:image" content="https://bodymindkey-ops.github.io/perehod/dissonans/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Golos+Text:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#060d1f; --bg2:#0a1730; --bg3:#0f2142;
+  --line:rgba(217,178,106,.22);
+  --gold:#d9b26a; --gold-2:#f3dca4; --gold-3:#a8823e;
+  --blue:#7fb6e8; --ice:#cfe4f7;
+  --text:#e8eef8; --muted:#a3b3cc;
+  --serif:"Cormorant Garamond",Georgia,serif;
+  --sans:"Golos Text",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --ease:cubic-bezier(.23,1,.32,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font:400 17px/1.65 var(--sans);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit}
+.wrap{width:min(1080px,100% - 32px);margin-inline:auto}
+.narrow{max-width:720px}
+section{position:relative;padding:100px 0}
+h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.1;text-wrap:balance}
+h2{font-size:clamp(32px,4.6vw,52px);margin-bottom:28px}
+h3{font-size:clamp(22px,2.4vw,28px)}
+p{text-wrap:pretty}
+p+p{margin-top:18px}
+b,strong{font-weight:500;color:var(--gold-2)}
+.gold{background:linear-gradient(100deg,var(--gold-3),var(--gold-2) 45%,var(--gold) 70%,var(--gold-2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.gi{font-family:var(--serif);font-style:italic;font-weight:500}
+.eyebrow{font:500 13px/1 var(--sans);letter-spacing:.22em;text-transform:uppercase;color:var(--blue);margin-bottom:18px;display:block}
+.muted{color:var(--muted)}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:18px 32px;border-radius:999px;font:600 16px/1 var(--sans);text-decoration:none;cursor:pointer;border:0;transition:transform .25s var(--ease),box-shadow .25s var(--ease),background .25s}
+.btn-gold{color:#1a1206;background:linear-gradient(120deg,#f6e2ad,#d9b26a 55%,#b88d45);box-shadow:0 10px 30px -10px rgba(217,178,106,.6),inset 0 1px 0 rgba(255,255,255,.5)}
+.btn-gold:hover{transform:translateY(-2px);box-shadow:0 16px 40px -12px rgba(217,178,106,.8),inset 0 1px 0 rgba(255,255,255,.5)}
+.btn-ghost{color:var(--ice);border:1px solid rgba(127,182,232,.45);background:rgba(127,182,232,.06)}
+.btn-ghost:hover{background:rgba(127,182,232,.14);transform:translateY(-2px)}
+.btn:active{transform:scale(.97)}
+.btn:focus-visible{outline:2px solid var(--gold-2);outline-offset:3px}
+.btn .arr{transition:transform .25s var(--ease)}
+.btn:hover .arr{transform:translateX(4px)}
+.cta-row{margin-top:36px}
+
+.js .rv{opacity:0;transform:translateY(24px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
+.js .rv.on{opacity:1;transform:none}
+
+/* 1. первый экран */
+.hero{min-height:100svh;display:flex;align-items:center;padding:80px 0 70px;overflow:hidden;
+  background:radial-gradient(60% 60% at 75% 35%,rgba(40,90,160,.35),transparent 70%),radial-gradient(40% 40% at 15% 90%,rgba(217,178,106,.12),transparent 70%),var(--bg)}
+#net{position:absolute;inset:0;width:100%;height:100%}
+.hero .wrap{position:relative;z-index:2}
+.byline{font-size:13px;letter-spacing:.14em;text-transform:lowercase;color:var(--muted);margin-bottom:30px}
+.kicker{font:600 14px/1 var(--sans);letter-spacing:.3em;color:var(--blue);margin-bottom:18px}
+.hero h1{font-size:clamp(46px,8.4vw,104px);letter-spacing:.03em;line-height:1;margin-bottom:28px;max-width:900px}
+.hero h1 span{display:block}
+.hero .lead{max-width:560px;font-size:19px;color:var(--ice);margin-bottom:26px}
+.facts{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:34px}
+.pill{padding:9px 15px;border-radius:999px;border:1px solid rgba(127,182,232,.4);font-size:14px;color:var(--ice);background:rgba(6,13,31,.55);backdrop-filter:blur(4px)}
+.pill.g{border-color:rgba(217,178,106,.55);color:var(--gold-2)}
+
+/* 2. лиса */
+.fox{background:linear-gradient(180deg,var(--bg),var(--bg2))}
+.fox-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:70px;align-items:center}
+.age{text-align:center}
+.age b{display:block;font:500 clamp(86px,12vw,150px)/.9 var(--serif);font-variant-numeric:lining-nums}
+.age span{display:block;margin-top:10px;font-size:15px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+.grapes{display:block;width:120px;height:auto;margin:0 auto 26px}
+.key{position:relative;margin:30px 0;padding:24px 26px;border:1px solid var(--line);border-radius:18px;background:linear-gradient(135deg,rgba(217,178,106,.09),rgba(127,182,232,.04));font:500 clamp(22px,2.4vw,27px)/1.35 var(--serif)}
+.key::before{content:"";position:absolute;left:-1px;top:20px;bottom:20px;width:3px;border-radius:3px;background:linear-gradient(var(--gold-2),var(--gold-3))}
+.hl{background:linear-gradient(transparent 62%,rgba(217,178,106,.28) 62%) no-repeat 0 0/0% 100%;transition:background-size 1.4s var(--ease) .3s}
+.hl.on{background-size:100% 100%}
+
+/* 3. учёные */
+.sci{background:var(--bg2)}
+.steps{display:grid;gap:18px;margin-top:40px}
+.step{display:grid;grid-template-columns:140px 1fr;gap:32px;padding:32px;border:1px solid var(--line);border-radius:22px;background:linear-gradient(160deg,rgba(15,33,66,.9),rgba(10,23,48,.6))}
+.step>*{min-width:0}
+.step .yr{font:500 46px/1 var(--serif);font-variant-numeric:lining-nums}
+.step .yr small{display:block;margin-top:8px;font:500 12px/1.3 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.pay{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:22px}
+.pay>div{min-width:0;padding:18px;border-radius:14px;border:1px solid rgba(127,182,232,.3);background:rgba(6,13,31,.5)}
+.pay .sum{font:600 34px/1 var(--serif);margin-bottom:8px;font-variant-numeric:lining-nums}
+.pay .res{font-size:14px;color:var(--muted)}
+.pay>.win{border-color:rgba(217,178,106,.6)}
+.pay .win .res{color:var(--gold-2)}
+.src{margin-top:26px;font-size:13px;color:var(--muted)}
+.src a{color:var(--muted)}
+
+/* 4. ребёнок */
+.child{background:linear-gradient(180deg,var(--bg2),var(--bg))}
+.excuses{display:flex;flex-wrap:wrap;gap:10px;margin:28px 0}
+.excuses span{padding:12px 18px;border-radius:999px;border:1px dashed rgba(207,228,247,.35);font:500 italic 21px/1.2 var(--serif);color:var(--ice);background:rgba(127,182,232,.05)}
+.chain{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:40px 0 10px}
+.chain div{position:relative;padding:18px 16px;border-radius:14px;border:1px solid rgba(127,182,232,.3);background:rgba(15,33,66,.6);font-size:15px;text-align:center}
+.chain div:last-child{border-color:rgba(217,178,106,.55);color:var(--gold-2)}
+.chain i{display:block;font:500 13px var(--sans);color:var(--blue);margin-bottom:6px;font-style:normal;letter-spacing:.14em}
+.chain div:not(:last-child)::after{content:"";position:absolute;right:-9px;top:50%;width:8px;height:8px;border-top:1.5px solid var(--gold);border-right:1.5px solid var(--gold);transform:translateY(-50%) rotate(45deg)}
+.js .chain div{opacity:0;transform:translateY(12px);transition:opacity .7s var(--ease),transform .7s var(--ease)}
+.chain.on div{opacity:1;transform:none}
+.chain.on div:nth-child(2){transition-delay:.35s}.chain.on div:nth-child(3){transition-delay:.7s}.chain.on div:nth-child(4){transition-delay:1.05s}
+
+/* 5. акцент */
+.accent{min-height:90svh;display:flex;align-items:center;text-align:center;background:radial-gradient(55% 60% at 50% 45%,rgba(40,90,160,.32),transparent 70%),var(--bg)}
+.accent .big{font:500 italic clamp(38px,6vw,76px)/1.12 var(--serif);max-width:960px;margin:0 auto 46px}
+.accent p.sub{max-width:640px;margin:0 auto;font-size:19px;color:var(--ice)}
+
+/* 6. второй выход */
+.exit{background:linear-gradient(180deg,var(--bg),var(--bg3))}
+.exit-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.fork svg{width:100%;height:auto;display:block}
+.fork .p1{stroke:rgba(207,228,247,.28);stroke-width:2;fill:none;stroke-dasharray:6 8}
+.fork .p2{stroke:url(#gl);stroke-width:3;fill:none;stroke-dasharray:520;stroke-dashoffset:520;transition:stroke-dashoffset 2.6s var(--ease) .4s}
+.fork.on .p2{stroke-dashoffset:0}
+.fork .lb{font-family:"Golos Text",sans-serif;font-size:15px}
+.fork .end2{opacity:0;transition:opacity 1s var(--ease) 2.4s}
+.fork.on .end2{opacity:1}
+
+/* 7. на встрече */
+.meet{background:var(--bg3)}
+.list{list-style:none;display:grid;gap:14px;margin-top:34px}
+.list li{display:grid;grid-template-columns:48px 1fr;gap:18px;align-items:start;padding:22px 24px;border:1px solid var(--line);border-radius:18px;background:rgba(6,13,31,.45);font-size:18px}
+.list li i{width:48px;height:48px;border-radius:50%;display:grid;place-items:center;font:500 22px var(--serif);font-style:normal;color:#1a1206;background:radial-gradient(circle at 35% 30%,#fbecc4,#d9b26a 70%)}
+.list li span{padding-top:10px}
+.feel{margin-top:34px;font:500 italic clamp(24px,2.6vw,30px)/1.35 var(--serif)}
+
+/* 8. детали */
+.det{background:var(--bg)}
+.det-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.card{border:1px solid var(--line);border-radius:20px;padding:26px 24px;background:linear-gradient(160deg,rgba(15,33,66,.9),rgba(10,23,48,.6))}
+.det-grid svg{width:38px;height:38px;stroke:var(--gold);fill:none;stroke-width:1.4;margin-bottom:16px}
+.det-grid h3{font-size:24px;margin-bottom:6px;color:var(--gold-2)}
+.det-grid p{font-size:15px;color:var(--muted)}
+
+/* 9. автор */
+.author{background:linear-gradient(180deg,var(--bg),var(--bg2))}
+.author-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:70px;align-items:center}
+.author .ph{position:relative;max-width:400px;width:100%;margin-inline:auto}
+.author .ph::before{content:"";position:absolute;inset:18px -18px -18px 18px;border:1px solid rgba(217,178,106,.55);border-radius:26px}
+.author .ph img{position:relative;display:block;width:100%;height:auto;border-radius:26px}
+.author h2{margin-bottom:10px}
+.author .role{font-size:18px;color:var(--ice);margin-bottom:24px}
+.author .nums{display:flex;gap:14px 40px;flex-wrap:wrap;margin-bottom:26px;padding:20px 0;border-block:1px solid var(--line)}
+.author .nums b{display:block;font:600 40px/1.1 var(--serif);font-variant-numeric:lining-nums}
+.author .nums span{font-weight:600;font-size:16px}
+
+/* 10. глубже */
+.deeper{background:var(--bg2)}
+.deeper .box{padding:50px;border-radius:28px;border:1px solid rgba(127,182,232,.35);background:radial-gradient(70% 120% at 100% 0%,rgba(127,182,232,.14),transparent 60%),rgba(6,13,31,.5)}
+
+/* 11. участие */
+.price{background:linear-gradient(180deg,var(--bg2),var(--bg))}
+.pr{display:grid;grid-template-columns:1.15fr 1fr 1fr;gap:18px;margin-top:40px;align-items:stretch}
+.pr .card{display:flex;flex-direction:column;padding:34px 28px}
+.pr .sum{font:500 46px/1 var(--serif);margin:16px 0 14px;font-variant-numeric:lining-nums}
+.pr p{flex:1;margin-bottom:26px;font-size:15px}
+.pr .main{border-color:rgba(217,178,106,.75);box-shadow:0 30px 80px -40px rgba(217,178,106,.55);background:linear-gradient(160deg,rgba(60,48,20,.45),rgba(15,33,66,.9))}
+.tag{align-self:flex-start;padding:6px 12px;border-radius:999px;font-size:12px;letter-spacing:.1em;text-transform:uppercase;background:rgba(217,178,106,.15);color:var(--gold-2);margin-bottom:14px}
+
+/* 12. вопросы */
+.faq{background:var(--bg)}
+details{border-bottom:1px solid var(--line)}
+summary{list-style:none;cursor:pointer;padding:24px 40px 24px 0;font:500 22px/1.3 var(--serif);position:relative}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"";position:absolute;right:6px;top:50%;width:12px;height:12px;border-right:1.5px solid var(--gold);border-bottom:1.5px solid var(--gold);transform:translateY(-70%) rotate(45deg);transition:transform .3s var(--ease)}
+details[open] summary::after{transform:translateY(-30%) rotate(-135deg)}
+details p{padding:0 0 24px;color:var(--muted)}
+
+/* 13. финал */
+.final{text-align:center;background:radial-gradient(50% 70% at 50% 50%,rgba(40,90,160,.3),transparent 70%),var(--bg2)}
+.final .l1{font:500 clamp(28px,4vw,44px)/1.25 var(--serif);max-width:860px;margin:0 auto 30px}
+.final .when{font-size:18px;color:var(--ice);margin-bottom:30px}
+
+footer{padding:46px 0 110px;background:var(--bg);font-size:14px;color:var(--muted);border-top:1px solid var(--line)}
+footer .wrap{display:flex;justify-content:space-between;gap:16px 24px;flex-wrap:wrap}
+footer .contacts{align-items:center;font-size:16px;color:var(--text);margin-bottom:26px;padding-bottom:26px;border-bottom:1px solid var(--line)}
+footer .contacts a{color:var(--gold-2)}
+footer .tg{display:inline-flex;align-items:center;gap:12px;text-decoration:none;font-weight:500}
+footer .tg svg{width:44px;height:44px;padding:11px 12px 11px 10px;border-radius:50%;background:linear-gradient(120deg,#f6e2ad,#d9b26a 55%,#b88d45);fill:#1a1206}
+footer .legal{margin-top:20px;font-size:13px}
+footer a{color:var(--muted)}footer a:hover{color:var(--gold-2)}
+
+.sticky{position:fixed;left:12px;right:12px;bottom:12px;z-index:50;display:none;transform:translateY(130%);transition:transform .5s var(--ease)}
+.sticky.show{transform:none}
+.sticky .btn{width:100%}
+
+@media (max-width:900px){
+  section{padding:76px 0}
+  .fox-grid,.exit-grid,.author-grid{grid-template-columns:1fr;gap:40px}
+  .det-grid,.pr{grid-template-columns:1fr}
+  .chain{grid-template-columns:1fr 1fr;row-gap:22px}
+  .chain div:nth-child(2)::after{display:none}
+  .deeper .box{padding:32px 22px}
+  .sticky{display:block}
+}
+@media (max-width:520px){
+  body{font-size:16px}
+  .hero{align-items:flex-end;padding-top:60px}
+  .hero h1{font-size:10.4vw;letter-spacing:.01em}
+  .hero .lead{font-size:17px}
+  .hero .btn,.cta-row .btn{width:100%}
+  .step{grid-template-columns:1fr;gap:14px;padding:24px 20px}
+  .key{padding:20px 18px}
+  .list li{grid-template-columns:40px 1fr;gap:14px;padding:18px;font-size:16px}
+  .list li i{width:40px;height:40px;font-size:19px}
+  .list li span{padding-top:7px}
+  .excuses span{font-size:19px}
+  .author .ph::before{inset:10px -10px -10px 10px}
+  summary{font-size:20px}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .js .rv,.js .chain div{opacity:1;transform:none}
+  .fork .p2{stroke-dashoffset:0}.fork .end2{opacity:1}
+}
+</style>
+</head>
+<body>
+
+<!-- 1. ПЕРВЫЙ ЭКРАН -->
+<header class="hero" id="top">
+  <canvas id="net" aria-hidden="true"></canvas>
+  <div class="wrap">
+    <div class="byline">архитектура сознания · дарья ростовцева</div>
+    <div class="kicker">ЗУМ-ВСТРЕЧА</div>
+    <h1 class="gold"><span>ТЕЛО.</span><span>КОГНИТИВНЫЙ ДИССОНАНС</span></h1>
+    <p class="lead">Мозг готов переписать убеждения, желания и даже представление о себе, лишь бы телу стало спокойнее. Встреча о механизме, который незаметно решает, какой жизнью жить человеку</p>
+    <div class="facts">
+      <span class="pill g live-date">20 декабря · 15:00 мск</span>
+      <span class="pill">Zoom</span>
+      <span class="pill">запись всем участникам</span>
+    </div>
+    <a class="btn btn-gold" href="https://payform.ru/6ddeBwD/" target="_blank" rel="noopener">Участвовать · 2 000 ₽ <span class="arr">→</span></a>
+  </div>
+</header>
+
+<main>
+<!-- 2. ЛИСА -->
+<section class="fox">
+  <div class="wrap fox-grid">
+    <div class="age rv">
+      <svg class="grapes" viewBox="0 0 120 140" aria-hidden="true">
+        <defs><radialGradient id="gr" cx=".35" cy=".3"><stop offset="0" stop-color="#fbecc4"/><stop offset=".7" stop-color="#d9b26a"/><stop offset="1" stop-color="#8a6a30"/></radialGradient></defs>
+        <path d="M60 22c0-10 6-16 16-18" stroke="#a8823e" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+        <path d="M62 16c10-8 26-6 32 4-12 4-24 2-32-4z" fill="none" stroke="#7fb6e8" stroke-width="1.4"/>
+        <g fill="url(#gr)">
+          <circle cx="44" cy="38" r="12"/><circle cx="68" cy="36" r="12"/><circle cx="90" cy="42" r="11"/>
+          <circle cx="34" cy="60" r="12"/><circle cx="58" cy="60" r="12"/><circle cx="82" cy="62" r="12"/>
+          <circle cx="46" cy="82" r="12"/><circle cx="70" cy="84" r="12"/>
+          <circle cx="58" cy="106" r="12"/>
+        </g>
+      </svg>
+      <b class="gold">2 500</b>
+      <span>лет этой басне</span>
+    </div>
+    <div>
+      <h2 class="rv">Лиса, которая правда перестала хотеть</h2>
+      <div class="rv">
+        <p>Басне про лису и виноград две с половиной тысячи лет. Лиса долго прыгает, не может достать гроздь и уходит со словами «он ещё зелёный». Обычно в этой истории видят обычную отговорку.</p>
+      </div>
+      <div class="key rv"><span class="hl">Но самое интересное в ней то, что лиса не обманывает. Она действительно перестаёт хотеть этот виноград</span></div>
+      <div class="rv">
+        <p>В 1957 году психолог Леон Фестингер дал этому механизму имя: когнитивный диссонанс. Когда желание и реальность расходятся, внутри возникает напряжение, и психика гасит его самым быстрым способом, какой у неё есть. Обычно не меняя реальность, а <b>уменьшая желание</b>.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 3. ЧТО ОБНАРУЖИЛИ УЧЁНЫЕ -->
+<section class="sci">
+  <div class="wrap">
+    <span class="eyebrow rv">Что обнаружили учёные</span>
+    <h2 class="rv">Диссонанс сначала живёт в&nbsp;теле</h2>
+    <div class="steps">
+      <div class="step rv">
+        <div class="yr gold">1959<small>опыт Фестингера</small></div>
+        <div>
+          <p>Фестингер просил людей выполнять скучнейшее задание, а потом рассказать следующему участнику, что было интересно. Одним за эту маленькую ложь платили 20 долларов, другим всего один.</p>
+          <div class="pay">
+            <div><div class="sum">$20</div><div class="res">задание так и осталось скучным</div></div>
+            <div class="win"><div class="sum gold">$1</div><div class="res">искренне вспоминали задание как увлекательное</div></div>
+          </div>
+          <p style="margin-top:18px">У них не было достаточной причины для лжи, поэтому разум просто изменил правду.</p>
+        </div>
+      </div>
+      <div class="step rv">
+        <div class="yr gold">+15<small>лет спустя</small></div>
+        <div>
+          <p>Через пятнадцать лет нашли то, что объясняет, зачем ему это. Участникам давали обычную таблетку-пустышку и говорили, что она вызывает внутреннее напряжение. И переписывание убеждений исчезало: людям было чем объяснить неприятное ощущение в теле, и разуму больше не нужно было ничего менять.</p>
+          <div class="key" style="margin-bottom:0"><span class="hl">Выходит, диссонанс сначала живёт в теле как напряжение, а мысли меняются уже потом, чтобы это напряжение снять</span></div>
+        </div>
+      </div>
+      <div class="step rv">
+        <div class="yr gold">Сегодня<small>снимки мозга</small></div>
+        <div>
+          <p>Сегодня это видно и на снимках мозга. Насколько сильно человек изменит своё мнение, предсказывает активность зон, которые считывают состояние тела. А люди с потерей памяти точно так же меняли свои предпочтения, хотя совсем не помнили сделанного выбора. <b>Механизм работает глубже сознания и обходится без него.</b></p>
+        </div>
+      </div>
+    </div>
+    <p class="src rv">Источники: <a href="https://www.jove.com/t/10333" target="_blank" rel="noopener">опыт Фестингера и таблетка-пустышка</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/19759538/" target="_blank" rel="noopener">снимки мозга</a> · <a href="https://dschacter.scholars.harvard.edu/publications/do-amnesics-exhibit-cognitive-dissonance-reduction-role-explicit-memory-and-a" target="_blank" rel="noopener">опыт с потерей памяти</a></p>
+  </div>
+</section>
+
+<!-- 4. РЕБЁНОК -->
+<section class="child">
+  <div class="wrap narrow">
+    <span class="eyebrow rv">Откуда берётся автопилот</span>
+    <h2 class="rv">Ребёнок, который выбирает за&nbsp;взрослого</h2>
+    <div class="rv">
+      <p>Отсюда становится понятно, откуда берётся автопилот. Взрослая жизнь постоянно просит решений, а внутри у многих живёт детская позиция, для которой всё новое означает опасность. Каждый раз, когда взрослое желание сталкивается с этим древним страхом, тело сжимается, и разум быстро находит объяснение, которое его успокоит.</p>
+    </div>
+    <div class="excuses rv"><span>«Не так уж и хотелось»</span><span>«Сейчас не время»</span><span>«Надо быть реалистом»</span><span>«У меня такой характер»</span></div>
+    <div class="chain" id="chain" aria-label="Схема: как тело выбирает за человека">
+      <div><i>01</i>взрослое желание</div>
+      <div><i>02</i>детский страх нового</div>
+      <div><i>03</i>тело сжимается</div>
+      <div><i>04</i>разум пишет обоснование</div>
+    </div>
+    <div class="rv" style="margin-top:30px">
+      <p>Человек уверен, что выбрал сам. На самом деле <b>выбор сделало тело</b>, а разум задним числом написал под ним красивое обоснование. Так, год за годом, желания тихо сжимаются до размеров, в которых ребёнку внутри не страшно. И жизнь, подогнанная под его безопасность, начинает казаться единственно возможной.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 5. АКЦЕНТ -->
+<section class="accent">
+  <div class="wrap">
+    <p class="big rv"><span class="gold">Разум редко ищет правду. Гораздо чаще он ищет способ успокоить тело</span></p>
+    <p class="sub rv">Поэтому самая незаметная форма бегства из жизни - бесконечная работа над собой. Каждое новое понимание приносит облегчение, тело на время затихает, диссонанс гаснет. А жизнь остаётся прежней</p>
+  </div>
+</section>
+
+<!-- 6. ВТОРОЙ ВЫХОД -->
+<section class="exit">
+  <div class="wrap exit-grid">
+    <div>
+      <span class="eyebrow rv">Второй выход</span>
+      <h2 class="rv">У диссонанса всегда есть два выхода</h2>
+      <div class="rv">
+        <p>Первый мозг выбирает сам и мгновенно: уменьшить желание до размеров привычной жизни. Второй почти никто не ищет, потому что его ищут в голове.</p>
+      </div>
+      <div class="key rv"><span class="hl">Это сделать новое безопасным для тела</span></div>
+      <div class="rv">
+        <p>Тогда напряжение уходит само, оправдания становятся не нужны, и та сила, что годами тратилась на борьбу с собой, возвращается в жизнь.</p>
+        <p><b>Именно этому и посвящена встреча.</b></p>
+      </div>
+    </div>
+    <div class="fork rv" id="fork" aria-label="Схема: два выхода из диссонанса">
+      <svg viewBox="0 0 420 380">
+        <defs><linearGradient id="gl" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#a8823e"/><stop offset="1" stop-color="#f3dca4"/></linearGradient></defs>
+        <path class="p1" d="M210 300 C210 230 110 210 80 120"/>
+        <path class="p2" d="M210 300 C210 220 320 200 340 70"/>
+        <circle cx="210" cy="310" r="40" fill="#0a1730" stroke="#7fb6e8" stroke-opacity=".6"/>
+        <text x="210" y="315" text-anchor="middle" class="lb" fill="#cfe4f7" font-size="14">диссонанс</text>
+        <g>
+          <rect x="10" y="62" width="150" height="56" rx="14" fill="#0a1730" stroke="rgba(207,228,247,.3)"/>
+          <text x="85" y="86" text-anchor="middle" class="lb" fill="#a3b3cc" font-size="13">1. уменьшить</text>
+          <text x="85" y="105" text-anchor="middle" class="lb" fill="#a3b3cc" font-size="13">желание</text>
+        </g>
+        <g class="end2">
+          <circle cx="340" cy="42" r="34" fill="rgba(217,178,106,.12)"/>
+          <rect x="250" y="10" width="164" height="56" rx="14" fill="#13284f" stroke="#d9b26a"/>
+          <text x="332" y="34" text-anchor="middle" class="lb" fill="#f3dca4" font-size="13">2. сделать новое</text>
+          <text x="332" y="53" text-anchor="middle" class="lb" fill="#f3dca4" font-size="13">безопасным для тела</text>
+        </g>
+        <text x="60" y="150" class="lb" fill="#a3b3cc" font-size="12">мозг выбирает сам</text>
+        <text x="236" y="196" class="lb" fill="#d9b26a" font-size="12">почти никто не ищет</text>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<!-- 7. НА ВСТРЕЧЕ -->
+<section class="meet" id="na-vstreche">
+  <div class="wrap narrow">
+    <span class="eyebrow rv">На встрече</span>
+    <h2 class="rv">О чём будет встреча</h2>
+    <ul class="list">
+      <li class="rv"><i>1</i><span>почему диссонанс начинается в теле и только потом становится мыслью</span></li>
+      <li class="rv"><i>2</i><span>как поймать момент, когда разум начинает переписывать желание</span></li>
+      <li class="rv"><i>3</i><span>почему понимание своих проблем иногда закрепляет их ещё сильнее</span></li>
+      <li class="rv"><i>4</i><span>как открывается второй выход, в котором не нужно отказываться от желаемого</span></li>
+    </ul>
+    <p class="feel rv"><span class="gold">Часть того, что происходит на встрече, словами не передать: это нужно почувствовать в теле</span></p>
+    <div class="cta-row rv"><a class="btn btn-gold" href="https://payform.ru/6ddeBwD/" target="_blank" rel="noopener">Участвовать · 2 000 ₽ <span class="arr">→</span></a></div>
+  </div>
+</section>
+
+<!-- 8. ДЕТАЛИ -->
+<section class="det">
+  <div class="wrap">
+    <span class="eyebrow rv">Детали</span>
+    <div class="det-grid">
+      <div class="card rv"><svg viewBox="0 0 38 38"><rect x="5" y="8" width="28" height="25" rx="4"/><path d="M5 15h28M12 4v7M26 4v7"/></svg><h3 class="live-date">20 декабря, 15:00 мск</h3><p>Время московское</p></div>
+      <div class="card rv"><svg viewBox="0 0 38 38"><rect x="4" y="10" width="21" height="18" rx="4"/><path d="m25 16 9-5v16l-9-5"/></svg><h3>Zoom</h3><p>Ссылка придёт после оплаты</p></div>
+      <div class="card rv"><svg viewBox="0 0 38 38"><circle cx="19" cy="19" r="14"/><path d="m16 13 9 6-9 6z"/></svg><h3>Запись</h3><p>Запись получают все участники</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 9. ОБ АВТОРЕ -->
+<section class="author">
+  <div class="wrap author-grid">
+    <div class="ph rv"><img src="../darya.jpg" width="900" height="1124" alt="Дарья Ростовцева" loading="lazy" decoding="async"></div>
+    <div>
+      <span class="eyebrow rv">Об авторе</span>
+      <h2 class="rv">Дарья Ростовцева</h2>
+      <p class="role rv">Основатель «Архитектуры сознания»</p>
+      <div class="nums rv"><div><b class="gold">10+ лет</b><span>исследований</span></div><div><b class="gold">5 000+</b><span>участников</span></div></div>
+      <div class="rv">
+        <p>Дарья соединяет то, что обычно изучают по отдельности: нейробиологию, подсознание и тело. Её подход обходится без долгих проработок. В основе лежит понимание того, как устроены мозг, гормоны и нервная система, и простые приёмы, которые меняют состояние уже во время практики.</p>
+        <p class="muted">Автор программ «Протокол остановки ума», «Код денег», «Внутренний Авторитет», «За пределами заболеваний» и «Биохимия денег».</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 10. ГЛУБЖЕ -->
+<section class="deeper">
+  <div class="wrap">
+    <div class="box rv">
+      <span class="eyebrow">Для тех, кто хочет глубже</span>
+      <h2>«Переход»: десять дней работы с&nbsp;телом</h2>
+      <p>На встрече механизм становится видимым. Чтобы тело действительно перестало выбирать за человека, ему нужно время и опыт новой безопасности, и для этого есть «Переход»: десять дней работы с телом, нервной системой, гормонами и подсознанием.</p>
+      <p>Программа уже идёт, присоединиться можно в любой день, после оплаты открываются все материалы. <b>Встреча входит в программу.</b></p>
+      <div class="cta-row"><a class="btn btn-ghost" href="https://bodymindkey-ops.github.io/perehod/">Подробнее о «Переходе» <span class="arr">→</span></a></div>
+    </div>
+  </div>
+</section>
+
+<!-- 11. УЧАСТИЕ -->
+<section class="price" id="uchastie">
+  <div class="wrap">
+    <span class="eyebrow rv">Участие</span>
+    <h2 class="rv">Выберите формат</h2>
+    <div class="pr">
+      <div class="card main rv">
+        <span class="tag">встреча</span>
+        <h3>Зум-встреча «Тело. Когнитивный диссонанс»</h3>
+        <div class="sum gold">2 000 ₽</div>
+        <p class="muted"><span class="live-date-text">Встреча 20 декабря в 15:00 мск</span> и её запись</p>
+        <a class="btn btn-gold" href="https://payform.ru/6ddeBwD/" target="_blank" rel="noopener">Участвовать <span class="arr">→</span></a>
+      </div>
+      <div class="card rv">
+        <h3>Программа «Переход»</h3>
+        <div class="sum gold">8 500 ₽</div>
+        <p class="muted">Программа на 10 дней, зум-встреча и её запись, Телеграм-канал с поддержкой, доступ навсегда</p>
+        <a class="btn btn-ghost" href="https://bodymindkey-ops.github.io/perehod/">Подробнее <span class="arr">→</span></a>
+      </div>
+      <div class="card rv">
+        <span class="tag">5 мест</span>
+        <h3>VIP-переход</h3>
+        <div class="sum gold">18 500 ₽</div>
+        <p class="muted">Всё, что входит в программу, и личная сессия с Дарьей: цели и личный план на 2027 год</p>
+        <a class="btn btn-ghost" href="https://bodymindkey-ops.github.io/perehod/#vip">Подробнее <span class="arr">→</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 12. ВОПРОСЫ -->
+<section class="faq">
+  <div class="wrap narrow">
+    <span class="eyebrow rv">Вопросы</span>
+    <h2 class="rv">Частые вопросы</h2>
+    <div class="rv">
+      <details><summary>Что если не получится быть вживую?</summary><p>Запись придёт всем участникам</p></details>
+      <details><summary>Нужна ли подготовка?</summary><p>Нет. Достаточно спокойного места, где никто не помешает</p></details>
+      <details><summary>Как приходит ссылка на Zoom?</summary><p>Ссылка придёт после оплаты</p></details>
+      <details><summary>Если «Переход» уже оплачен?</summary><p>Встреча уже входит в программу</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- 13. ФИНАЛ -->
+<section class="final">
+  <div class="wrap">
+    <p class="l1 rv">Каждое желание, от которого человек когда-то «сам отказался», никуда не исчезло. <span class="gold gi">Тело помнит, чего хотело.</span> Встреча о том, как вернуть себе право этого хотеть</p>
+    <p class="when rv live-date">20 декабря · 15:00 мск</p>
+    <div class="rv"><a class="btn btn-gold" href="https://payform.ru/6ddeBwD/" target="_blank" rel="noopener">Участвовать · 2 000 ₽ <span class="arr">→</span></a></div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap contacts">
+    <span>ПОДДЕРЖКА: <a href="https://t.me/TheBodyMindCode_support" target="_blank" rel="noopener">@TheBodyMindCode_support</a></span>
+    <a class="tg" href="https://t.me/+hwuWRnVb0GQxNGJi" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.9 4.3 18.8 19c-.2 1-.9 1.3-1.7.8l-4.8-3.5-2.3 2.2c-.3.3-.5.5-1 .5l.4-4.9 8.9-8c.4-.4-.1-.5-.6-.2L6.7 12.8l-4.7-1.5c-1-.3-1-1 .2-1.5l18.4-7.1c.9-.3 1.6.2 1.3 1.6z"/></svg>Телеграм-канал</a>
+  </div>
+  <div class="wrap">
+    <span><a href="https://thebodymindcode.ru/oferta/" target="_blank" rel="noopener">Оферта</a> · <a href="https://thebodymindcode.ru/politika/" target="_blank" rel="noopener">Политика конфиденциальности</a></span>
+  </div>
+  <div class="wrap legal">
+    <span>© 2026 Архитектура Сознания</span>
+    <span>ИП Ростовцева Дарья Валерьевна · <span style="white-space:nowrap">ИНН: 241103415641</span></span>
+  </div>
+</footer>
+
+<div class="sticky" id="sticky"><a class="btn btn-gold" href="https://payform.ru/6ddeBwD/" target="_blank" rel="noopener">Участвовать · 2 000 ₽ <span class="arr">→</span></a></div>
+
+<script>
+(function(){
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+/* после начала встречи (20.12 15:00 мск = 12:00 UTC) дата меняется на запись */
+if(Date.now()>=Date.UTC(2026,11,20,12,0)){
+  document.querySelectorAll('.live-date').forEach(e=>e.textContent='Встреча доступна в записи');
+  document.querySelectorAll('.live-date-text').forEach(e=>e.textContent='Запись встречи');
+}
+
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}}),{threshold:.2});
+document.querySelectorAll('.rv,.hl,#chain,#fork').forEach(el=>io.observe(el));
+
+/* нейросеть на первом экране */
+const cv=document.getElementById('net'),cx=cv.getContext('2d');
+let W,H,nodes=[],edges=[],pulses=[];
+function build(){
+  const D=Math.min(devicePixelRatio||1,2);W=cv.clientWidth;H=cv.clientHeight;cv.width=W*D;cv.height=H*D;cx.setTransform(D,0,0,D,0,0);
+  const mob=W<900,n=mob?60:120;nodes=[];
+  const x0=mob?0:W*.45,y1=mob?H*.42:H;
+  for(let i=0,t=0;nodes.length<n&&t<5000;t++){const x=x0+Math.random()*(W-x0),y=Math.random()*y1;
+    if(nodes.every(o=>Math.hypot(o.hx-x,o.hy-y)>(mob?34:52)))nodes.push({hx:x,hy:y,x,y,p:Math.random()*6.28,r:Math.random()*1.5+.8})}
+  edges=[];nodes.forEach((a,i)=>nodes.map((b,j)=>[j,Math.hypot(a.hx-b.hx,a.hy-b.hy)]).filter(v=>v[0]!==i).sort((p,q)=>p[1]-q[1]).slice(0,3).forEach(([j])=>{if(!edges.some(e=>e[0]===j&&e[1]===i))edges.push([i,j])}));
+  pulses=[];
+}
+function frame(t){
+  cx.clearRect(0,0,W,H);
+  nodes.forEach(n=>{n.x=n.hx+Math.sin(t/1500+n.p)*2.4;n.y=n.hy+Math.cos(t/1800+n.p)*2.4});
+  cx.lineWidth=.7;cx.strokeStyle='rgba(127,182,232,.2)';
+  edges.forEach(([i,j])=>{const a=nodes[i],b=nodes[j];cx.beginPath();cx.moveTo(a.x,a.y);cx.lineTo(b.x,b.y);cx.stroke()});
+  if(!RM&&pulses.length<(W<900?8:18)&&Math.random()<.22){const e=edges[Math.random()*edges.length|0];if(e)pulses.push({e,k:0,s:.008+Math.random()*.012,rev:Math.random()<.5})}
+  pulses=pulses.filter(p=>p.k<=1);
+  pulses.forEach(p=>{p.k+=p.s;const a=nodes[p.e[p.rev?1:0]],b=nodes[p.e[p.rev?0:1]];const x=a.x+(b.x-a.x)*p.k,y=a.y+(b.y-a.y)*p.k;
+    const g=cx.createRadialGradient(x,y,0,x,y,9);g.addColorStop(0,'rgba(246,226,173,.95)');g.addColorStop(1,'rgba(217,178,106,0)');cx.fillStyle=g;cx.beginPath();cx.arc(x,y,9,0,6.28);cx.fill()});
+  nodes.forEach(n=>{const tw=.55+.45*Math.sin(t/900+n.p*3);cx.fillStyle=`rgba(243,220,164,${.3+.5*tw})`;cx.beginPath();cx.arc(n.x,n.y,n.r,0,6.28);cx.fill()});
+  if(!RM)requestAnimationFrame(frame);
+}
+build();addEventListener('resize',()=>{build();if(RM)frame(0)});requestAnimationFrame(frame);
+
+/* липкая кнопка на телефоне */
+const sticky=document.getElementById('sticky'),hero=document.getElementById('top'),pr=document.getElementById('uchastie');
+function stick(){const r=pr.getBoundingClientRect();sticky.classList.toggle('show',scrollY>hero.offsetHeight*.8&&!(r.top<innerHeight&&r.bottom>0))}
+addEventListener('scroll',stick,{passive:true});stick();
+})();
+</script>
+</body>
+</html>
